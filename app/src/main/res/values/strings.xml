@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GYM RAT</string>
+    <string name="login_title">Welcome to GYM RAT</string>
+    <string name="login_subtitle">Track your bodybuilder journey &amp; fitness plans</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Create Account</string>
+    <string name="username">Username / Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="no_account_prompt">Don\'t have an account? Create one</string>
+    <string name="have_account_prompt">Already have an account? Sign In</string>
+
+    <string name="dashboard_title">Gym Rat Command Center</string>
+    <string name="bodybuilder_info_title">Bodybuilder Profile</string>
+    <string name="name">Name</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="goal">Fitness Goal</string>
+
+    <string name="page_profile">Bodybuilder Profile</string>
+    <string name="page_profile_desc">Manage height, weight, BMI &amp; bodybuilding goals</string>
+    <string name="page_bulking">Bulking Plan</string>
+    <string name="page_bulking_desc">Calories surplus, protein targets &amp; shake recipes</string>
+    <string name="page_meals">Meal Program &amp; Recipes</string>
+    <string name="page_meals_desc">Tailored high-protein breakfast, lunch, shake &amp; dinner meals</string>
+    <string name="page_workout">Workout Routines</string>
+    <string name="page_workout_desc">Split routines, training days &amp; exercise selection</string>
+    <string name="page_diet">Diet &amp; Nutrition Macros</string>
+    <string name="page_diet_desc">Daily calories, protein, carbs &amp; fats macro distribution</string>
+
+    <string name="bulking_plan_title">Bulking Plan Details</string>
+    <string name="surplus_calories">Surplus Calories (kcal)</string>
+    <string name="protein_target">Protein Target (g)</string>
+    <string name="shake_recipes">Shake Recipes</string>
+    <string name="daily_water_intake">Daily Water Intake (L)</string>
+    <string name="sleep_hours">Sleep Hours (hrs)</string>
+
+    <string name="workout_plan_title">Workout Plan Details</string>
+    <string name="workout_split">Workout Split</string>
+    <string name="training_days">Training Days / Week</string>
+    <string name="target_muscle">Target Muscle Focus</string>
+    <string name="push_days">Push Days / Week</string>
+    <string name="pull_days">Pull Days / Week</string>
+
+    <string name="diet_plan_title">Diet Plan Details</string>
+    <string name="calories">Total Calories (kcal)</string>
+    <string name="protein_g">Protein (g)</string>
+    <string name="carbs_g">Carbs (g)</string>
+    <string name="fats_g">Fats (g)</string>
+
+    <string name="meal_program_title">Anabolic Meal Program</string>
+    <string name="add_custom_meal">Add Custom Meal</string>
+
+    <string name="save_profile">Save Changes</string>
+    <string name="auto_generate_plans">Generate Smart Plan</string>
+    <string name="logout">Sign Out</string>
+</resources>

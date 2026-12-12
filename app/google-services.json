@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "80902121167",
+    "project_id": "gym-rat-3151b",
+    "storage_bucket": "gym-rat-3151b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:80902121167:android:e6139a5c8c2a4d4fef39ba",
+        "android_client_info": {
+          "package_name": "com.example.gymrat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3vxU8OWyQpOPQJLjcVDzLQVtrMw9SLOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
